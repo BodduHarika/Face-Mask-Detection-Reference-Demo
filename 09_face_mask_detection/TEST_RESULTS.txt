@@ -1,0 +1,25 @@
+Core smoke test (synthetic data)
+Exit status: 0
+Face Mask Detection Using Raspberry Pi 80 rows {'Generated images': 320, 'Test images': 80, 'Toy accuracy': '100.0%', 'Classes': 2}
+
+
+Output validation tests
+test_csv_and_sqlite_match (__main__.DemoTest.test_csv_and_sqlite_match) ... ok
+test_metrics_and_dashboard (__main__.DemoTest.test_metrics_and_dashboard) ... ok
+test_queries (__main__.DemoTest.test_queries) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+OK
+
+
+Output validation tests
+test_csv_and_sqlite_match (__main__.DemoTest.test_csv_and_sqlite_match) ... ok
+test_metrics_and_dashboard (__main__.DemoTest.test_metrics_and_dashboard) ... ok
+test_queries (__main__.DemoTest.test_queries) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+OK

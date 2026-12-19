@@ -1,0 +1,3 @@
+-- Name your imported table records. Create each measure separately.
+Test Images = COUNTROWS(records)
+Toy Accuracy = AVERAGE(records[correct])
